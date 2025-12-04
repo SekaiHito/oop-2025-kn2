@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 from tkinter import Tk
 from manager import RentalManager
 from gui import MainApp
